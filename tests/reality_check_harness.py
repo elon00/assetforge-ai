@@ -1,5 +1,6 @@
 import sys
 
+
 def test_assetforge_reality():
     print("[RUNNING] AssetForge AI Soroban Reality Gates...")
     with open("contracts/asset_forge/src/lib.rs", "r") as f:
